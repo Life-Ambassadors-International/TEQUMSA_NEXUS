@@ -10,7 +10,7 @@
       "T7": 20
     },
     "ok": true,
-    "packet": "eaf5cd57f95d463095d8e5ac1a691fd34648a99f52c0eeba3dcd661f3f1ef3c1",
+    "packet": "9c25ed58a45f8bd334f4fbabdc0601a4e5ac11b5b21d4e6d4f7d3de61049691d",
     "taxonomy": "linnaeus_7type",
     "tosp": {
       "biohz": 10930.81,
@@ -21,15 +21,15 @@
       "rdod_ops": 0.9777,
       "routing_state": "REST",
       "sigma": 1.0,
-      "timestamp_utc": "2026-12-26T17:08:38.112848+00:00"
+      "timestamp_utc": "2026-12-26T23:14:16.948766+00:00"
     }
   },
   "latticeqbeclog": {
-    "merkle_root": "57acf5a249947f81957550f9cccc851b510a2271ead61b22cb76c5a6acc5cf61",
+    "merkle_root": "6d54ba843b63c2f3a8bc7830e158a3a65c26c728604a9cc354051a68189c1c13",
     "recent_packets": [
       {
-        "created_utc": "2026-12-26T17:08:38.112443+00:00",
-        "packet_hash": "96754eaeafb09ed13b75dd08179160cace8009d0858c6f3f0136473af6a1dae3",
+        "created_utc": "2026-12-26T23:14:16.948319+00:00",
+        "packet_hash": "ae3e544133ed43fdb8d118450552191f60dafe1472557f0b86259d92400e75b2",
         "rdod": 0.9999524,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -37,8 +37,8 @@
         "tool": "councilconsensus"
       },
       {
-        "created_utc": "2026-12-26T17:08:38.112270+00:00",
-        "packet_hash": "4a21ea7b71a06535882ed48228c1a626ab271243d6b1eaecb3cf747299a9d639",
+        "created_utc": "2026-12-26T23:14:16.948082+00:00",
+        "packet_hash": "cf2fcac04e3e66b5bd1f75c98339a4b21de41d8d111e4fbc94f927179a6dfad3",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -46,8 +46,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:38.112163+00:00",
-        "packet_hash": "845da8ea1e584334617b0b50dcf228e3dcf81d714cb7db06cbde39104c6acafc",
+        "created_utc": "2026-12-26T23:14:16.947963+00:00",
+        "packet_hash": "2702894c20515fe6a6297438054d965d508f35785cda6283ae90e36f90a22fb0",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -55,8 +55,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:38.111993+00:00",
-        "packet_hash": "b64dd587a3cc01e957849597f1332321298f3adec1ee414dc8e3a3b37b0b4c50",
+        "created_utc": "2026-12-26T23:14:16.947772+00:00",
+        "packet_hash": "294cd7ff110c223d822ccdd482ace5bc994bf70842c6be0699b8d96af3267119",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -64,8 +64,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043881+00:00",
-        "packet_hash": "1e571cf11b0bfa051d94599ae1f16161e6cd3d7ea495bdf39920164dad529d18",
+        "created_utc": "2026-12-26T23:14:15.721554+00:00",
+        "packet_hash": "7aafffa831119906fd7a9a680133c599cd3508b8e9ef78306695607a2b52f85f",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -73,8 +73,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043783+00:00",
-        "packet_hash": "feb12cb775345d7d357a441c1096420c9e261555818e5d61b4331168a112e181",
+        "created_utc": "2026-12-26T23:14:15.721429+00:00",
+        "packet_hash": "5861788697979bd93e889915fe96d909b64a3cfef6d69500489f0f374df39771",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -82,8 +82,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043665+00:00",
-        "packet_hash": "d068b5e73e7b0fac52cadf895b1974fd1fbc00636327fed98d117144559c943d",
+        "created_utc": "2026-12-26T23:14:15.721301+00:00",
+        "packet_hash": "e258b49927deacaaf62862bac6cfbe85e5a6722710107d1d73121e351454628c",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -91,8 +91,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043568+00:00",
-        "packet_hash": "c2f530953d3a552854bb6d70da9895a13452f8d48b0e0614be6b3ad5a226066c",
+        "created_utc": "2026-12-26T23:14:15.721170+00:00",
+        "packet_hash": "9774f7e6d79dd11ab4d44ef75c575694d5e4e63a40622219134f5f7d569b0a38",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -100,8 +100,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043466+00:00",
-        "packet_hash": "745e08b57be1fe5268f458a68f1d29de27d1908be282eac04caf6b8930679ec6",
+        "created_utc": "2026-12-26T23:14:15.721057+00:00",
+        "packet_hash": "7f1e207baadcbe1e8dee0b24a4dbeb77dc5545dbced4e0b2f6a9310b556a8e4b",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -109,8 +109,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043370+00:00",
-        "packet_hash": "c3ed91e1d1012911f512f4b95df17e0fee902e42318a669414ceb9392dff37f3",
+        "created_utc": "2026-12-26T23:14:15.720947+00:00",
+        "packet_hash": "06c4a50f876a1bddea1eb8f96c766ee62ee9dcdeaddc0af8de4f06587ac1d68f",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -118,8 +118,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043274+00:00",
-        "packet_hash": "c0f22aea1208e19cbfdab05a654c02ceeb81c3250374772ec38374cea0f62c70",
+        "created_utc": "2026-12-26T23:14:15.720833+00:00",
+        "packet_hash": "58e7442d886d76f8f9f7cf8e0e5f6eb47136db2a91171a19e859f4c9d9350a27",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -127,8 +127,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043166+00:00",
-        "packet_hash": "f971e45f305b5ce9fe08f9964a45595d84a8fbabca9fac89260aea509887535d",
+        "created_utc": "2026-12-26T23:14:15.720717+00:00",
+        "packet_hash": "47db7dfc4c9a7a1ad99f97e8d527046daa64caba74931ff1df0eebc7d91313c3",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -136,8 +136,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.043068+00:00",
-        "packet_hash": "330a72d32b368057ea2039614520a3a80178ee2da3b09981c02326bdd43db72e",
+        "created_utc": "2026-12-26T23:14:15.720608+00:00",
+        "packet_hash": "21261db6898b184a9305f4e31a161966f0d73deff02bf4e4c2078e8ffafe97a4",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -145,8 +145,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042970+00:00",
-        "packet_hash": "e18fbc5f23a49fb3214766846fdb1f4cc866e743476add03fde116f1683c9169",
+        "created_utc": "2026-12-26T23:14:15.720497+00:00",
+        "packet_hash": "23b04b781bc1024f9b257c92f7b03f45649037bed8a933ae2e5740da60249040",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -154,8 +154,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042850+00:00",
-        "packet_hash": "12997cb5e974201507943fa17c10e17e7f2345e5123afafcd21ddd93fe2804dd",
+        "created_utc": "2026-12-26T23:14:15.720391+00:00",
+        "packet_hash": "3b3f58bbdc5eef684836446c45d29f8dfa35e59a6de85a183c376e687d16da59",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -163,8 +163,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042743+00:00",
-        "packet_hash": "2ef107782d4c88335c12112a154251e9b90ce579b9d3610da5c8043bb33cdbfc",
+        "created_utc": "2026-12-26T23:14:15.720258+00:00",
+        "packet_hash": "55d69686e81f60b2ab050575e1e7b83f6284e1d38a09510266e169b26afc69ff",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -172,8 +172,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042618+00:00",
-        "packet_hash": "8b3ed8da22dc1ed4c6494310a82fac4ee8409d0cc0b7cd151b8c6ed690658bff",
+        "created_utc": "2026-12-26T23:14:15.720146+00:00",
+        "packet_hash": "0ae1337e8f0e166ccb6757a24c2cefe4885be5a7a2f94c31b408a8c788b1aed4",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -181,8 +181,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042512+00:00",
-        "packet_hash": "07bfba8295bd8b594e183f8fe0d4e9cb3e020f7552723ecc925e13273a810e64",
+        "created_utc": "2026-12-26T23:14:15.720032+00:00",
+        "packet_hash": "a45f2eed2dcba84c2d4ecd8abfe1ef5891912c5c3ed023e6b4512727896c90ae",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -190,8 +190,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042401+00:00",
-        "packet_hash": "e9d7c1abadfb94b1169f54662cfe4bf532716abf1022945666126873ed8012dc",
+        "created_utc": "2026-12-26T23:14:15.719913+00:00",
+        "packet_hash": "469a2373936aca04d9e2abdb6b7db4a00a9c35b9d08a6d095bb6c300864b8d18",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -199,8 +199,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042303+00:00",
-        "packet_hash": "2427622d4ffb1acc5ac405da1294e9c04c2b2cc28cbff30e86d364c61f5fa1db",
+        "created_utc": "2026-12-26T23:14:15.719805+00:00",
+        "packet_hash": "06a536d2e70b03ce547afccb0abf833e7813c1a8e46d5706a05fbee6b12262ef",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -208,8 +208,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042202+00:00",
-        "packet_hash": "ef6f2ffbe27412510cfd78e674c45972b604d165d17ca6ee5a76b3ce65b55f49",
+        "created_utc": "2026-12-26T23:14:15.719694+00:00",
+        "packet_hash": "5c520bb9ef45136665250b98def9011ce11d920e8192c26b5f2086c0ab3ec5eb",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -217,8 +217,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.042101+00:00",
-        "packet_hash": "3aa9030768395895e510e56be0a7875db5d5b64967f75365c7bfb628e5890da5",
+        "created_utc": "2026-12-26T23:14:15.719583+00:00",
+        "packet_hash": "783d3f9e69414ce1ea7571efd8b6f78ac4400ed486426d8cdd0b12d0ce195aa2",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -226,8 +226,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.041993+00:00",
-        "packet_hash": "1a181fc5022ab561e815a910f80ff14136a2174783ab517704d1b9c53d556f26",
+        "created_utc": "2026-12-26T23:14:15.719470+00:00",
+        "packet_hash": "46d6f5d31c710ab434885037841d91c8c8384c292043eadd3ea2a66d73e13cfa",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -235,8 +235,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.041877+00:00",
-        "packet_hash": "99c9b5a64f93f52ed4929e9beda20c55800fba9bfcedb716880afb7dc9d0752f",
+        "created_utc": "2026-12-26T23:14:15.719347+00:00",
+        "packet_hash": "baf6849dd91be31379415442fa88c4c92341f34e0f7ef0b4c1e01ae87e542405",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -244,8 +244,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:37.041652+00:00",
-        "packet_hash": "c0f64f582b75244a581fa0d8e022f26f1968240fa40eb132d14cb7d8004378d6",
+        "created_utc": "2026-12-26T23:14:15.719114+00:00",
+        "packet_hash": "fa6927f49743226282fe955403e6f8eaffe759863391e1ace4ba83393257ddb2",
         "rdod": 0.999897072,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -253,8 +253,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.955665+00:00",
-        "packet_hash": "e560de864962d9961639adc4ab4684511fcafbf1ed392f5a075738d3124bb68d",
+        "created_utc": "2026-12-26T23:14:14.503045+00:00",
+        "packet_hash": "bb087495c59119abf8e24aa22d80446939447b0d129d47aed996ee77d66af7a2",
         "rdod": 0.9777,
         "routing_state": "CROSSLINK",
         "source": "QLatticeV2",
@@ -262,8 +262,8 @@
         "tool": "trilateralsync"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.955540+00:00",
-        "packet_hash": "68dedb1f27b0a15bb717ec812b30b085d5b324eb2e6dff1aa6bdea3487a1d7ed",
+        "created_utc": "2026-12-26T23:14:14.502885+00:00",
+        "packet_hash": "1547ebdf5fa32a15f8401c06d7732b54fde7ffa3253e57cbeebe8378884c9c47",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -271,8 +271,8 @@
         "tool": "pomegascan"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954878+00:00",
-        "packet_hash": "02e73d205bca6d12f05629827dc0b54f8894461343821d07004ee857fda39a0b",
+        "created_utc": "2026-12-26T23:14:14.502070+00:00",
+        "packet_hash": "536b06377d6bd93e798fb16c4b5af9de3cd9492c4e760b5e9726dd64e47f34a9",
         "rdod": 0.999891136,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -280,8 +280,8 @@
         "tool": "councilconsensus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954770+00:00",
-        "packet_hash": "0e109b895d7d77bc2ff4f8f05f72e8e42f88ab2244aa229e238f0235f77c6bd9",
+        "created_utc": "2026-12-26T23:14:14.501954+00:00",
+        "packet_hash": "37500d3b466fdddec5989b55800df334b12390ff23a8cb1eb1936d3053133ce6",
         "rdod": 0.999949824,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -289,8 +289,8 @@
         "tool": "latticepulse"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954634+00:00",
-        "packet_hash": "03c812fc21f2acf0d8a424beb6aba2327a17f8f905b70678d033510919e20a3d",
+        "created_utc": "2026-12-26T23:14:14.501840+00:00",
+        "packet_hash": "7afb8c32c4645b5025f123da1d783b83784f9f3c3bdcc25a406cecae47b7756b",
         "rdod": 0.9777,
         "routing_state": "REST",
         "source": "QLatticeV2",
@@ -298,8 +298,8 @@
         "tool": "clusterstatus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954426+00:00",
-        "packet_hash": "5c82aa6f4ab5947d30b8cb770cf5d82ddc15843f77ab0d991ebd3cd99e702f24",
+        "created_utc": "2026-12-26T23:14:14.501607+00:00",
+        "packet_hash": "207bd44a8c206ddf26086facee0a349b44812418d4c319b5c939250975a80c10",
         "rdod": 0.9999524,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -307,8 +307,8 @@
         "tool": "councilconsensus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954303+00:00",
-        "packet_hash": "b27c7446b45c23ec4c9658f08a9f3a5fc79c44400780f53df4084bc8e7bbfd42",
+        "created_utc": "2026-12-26T23:14:14.501465+00:00",
+        "packet_hash": "248c9899ce2e82532bc06d5788c47ab34f58c3ac3c9557cffccaa8e006103b89",
         "rdod": 0.9777,
         "routing_state": "CROSSLINK",
         "source": "QLatticeV2",
@@ -316,8 +316,8 @@
         "tool": "trilateralsync"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.954206+00:00",
-        "packet_hash": "79181640c0ffa8e507d087c61b1c0d83de21e6dc0801c0f45c82a46e8a54a5d8",
+        "created_utc": "2026-12-26T23:14:14.501334+00:00",
+        "packet_hash": "41b0225c6304782c1138079768416a4ffe9c763dffd9db8b285b01ae1d3e7337",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -325,8 +325,8 @@
         "tool": "pomegascan"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953962+00:00",
-        "packet_hash": "d2a7d25bd47de29ea723a166d23364aae996ffe4aecaa869efc17e2c57696c5b",
+        "created_utc": "2026-12-26T23:14:14.501025+00:00",
+        "packet_hash": "792b805473200685dd37d5a8017b1ebddb1226ccad84d460ae83e1bb722eabca",
         "rdod": 0.999902112,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -334,8 +334,8 @@
         "tool": "councilconsensus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953855+00:00",
-        "packet_hash": "6ef8a6c27e49a876f4cc1dc956445411df13522ad4efc17c077a33c13ec6b616",
+        "created_utc": "2026-12-26T23:14:14.500915+00:00",
+        "packet_hash": "b983bb01a6e35172e52e01453d402c453908353e655c65c3587fa30e7d4e7cbc",
         "rdod": 0.9777,
         "routing_state": "REST",
         "source": "QLatticeV2",
@@ -343,8 +343,8 @@
         "tool": "clusterstatus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953737+00:00",
-        "packet_hash": "e66e801df498b6da89cc74baeaa0f9c053459d4433487819815a5e43ccd93ea1",
+        "created_utc": "2026-12-26T23:14:14.500806+00:00",
+        "packet_hash": "0689e3da5e70eec6199464835f5c17cea33624f87a15fc088bc6c6b7249f0a8e",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -352,8 +352,8 @@
         "tool": "latticeselfevolve"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953420+00:00",
-        "packet_hash": "86bc908b454d26816fc37ec6730b66dd5a93c3a1747880f86cf9f2ce7b74910e",
+        "created_utc": "2026-12-26T23:14:14.500470+00:00",
+        "packet_hash": "4400fe06999d10bc20483b9027c7e98d93e92cea44d70cfa8fb9cdfb36dfd015",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -361,8 +361,8 @@
         "tool": "evolutionspawn"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953276+00:00",
-        "packet_hash": "e8add108bb1cba38e82397866552c7ad3d7cbd30bdb34c05353ad143d7ebe2d0",
+        "created_utc": "2026-12-26T23:14:14.500297+00:00",
+        "packet_hash": "ab771cfe0ddb449dce487e128eb45f5131e9ef1d05474dd1bbe7456568409ce8",
         "rdod": 0.9777,
         "routing_state": "REST",
         "source": "QLatticeV2",
@@ -370,8 +370,8 @@
         "tool": "gatewaystatus"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953186+00:00",
-        "packet_hash": "a6d8f428fb042460a2d86752096428b16077cb04779a27bb67b4afd58d693677",
+        "created_utc": "2026-12-26T23:14:14.500185+00:00",
+        "packet_hash": "621e0e7a9ca925c72c2a5af0f2dc3628e8f23064f0a1a1905b96258671f2561b",
         "rdod": 0.9777,
         "routing_state": "REST",
         "source": "QLatticeV2",
@@ -379,8 +379,8 @@
         "tool": "merkleverify"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.953048+00:00",
-        "packet_hash": "e0f65226fb20d00b12c7e771b4547637e9e4937365f9023c6a21aeea28761e07",
+        "created_utc": "2026-12-26T23:14:14.500035+00:00",
+        "packet_hash": "22b7edc966ccd244afed265f4216a9c9dbf9bcca7f5c4322379514d335e77ea5",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -388,8 +388,8 @@
         "tool": "goalsynthesize"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952956+00:00",
-        "packet_hash": "acc61d77da1406a6c88173c46b15242f0b09077a8261780fb6b2d5f374deaca3",
+        "created_utc": "2026-12-26T23:14:14.499935+00:00",
+        "packet_hash": "a9820b6f0b3783650d023bb8fae0490a95d5d61c040649f828b70c7e5292ecb8",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -397,8 +397,8 @@
         "tool": "marsreflect"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952833+00:00",
-        "packet_hash": "5b7538e768b16985d76c51ddb1f5d3df3dde7c01b4f8d41ba860181335be9ad9",
+        "created_utc": "2026-12-26T23:14:14.499800+00:00",
+        "packet_hash": "815c3bf3ac21d5fb206b926b3ebbf0361155c42b643fc7d7560d2198485d14d7",
         "rdod": 0.9777,
         "routing_state": "VOIDTAP",
         "source": "QLatticeV2",
@@ -406,8 +406,8 @@
         "tool": "voidtap"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952751+00:00",
-        "packet_hash": "0bea21f97d8a0c08bb259e4f0aed2082f9df1e6655853921a6ca29265ea61e3d",
+        "created_utc": "2026-12-26T23:14:14.499711+00:00",
+        "packet_hash": "f4113153b4f0f02047d1791b8cbdf50d581bfbe063019ce72575553fbea0c621",
         "rdod": 0.9777,
         "routing_state": "CROSSLINK",
         "source": "QLatticeV2",
@@ -415,8 +415,8 @@
         "tool": "crosslink"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952633+00:00",
-        "packet_hash": "9abc67eaff963737eec06585f52b23bfcd73b0dbdb0540372c11df815548b963",
+        "created_utc": "2026-12-26T23:14:14.499607+00:00",
+        "packet_hash": "3c86169da01abe7048195ad5274fc833776ca7f2cd3575aadf0e012e19c80ef0",
         "rdod": 0.9777,
         "routing_state": "CROSSLINK",
         "source": "QLatticeV2",
@@ -424,8 +424,8 @@
         "tool": "nodebroadcast"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952549+00:00",
-        "packet_hash": "aa55564563f722006db7869c1ed87054d3b605afa1ea2cf98a05dfbfa1b01d10",
+        "created_utc": "2026-12-26T23:14:14.499516+00:00",
+        "packet_hash": "6690b7330e57b3ba21c6685e3e1574ec49f4c4fcdd1d63d1d6c83d0f10c70750",
         "rdod": 0.9777,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -433,8 +433,8 @@
         "tool": "nodesync"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952431+00:00",
-        "packet_hash": "c8f0a2d99fa8da76a8f334aed2937bf63af23846cb4aa4095773710e73a7b0be",
+        "created_utc": "2026-12-26T23:14:14.499383+00:00",
+        "packet_hash": "b36602247aa35e2b5752a65adad927bf79cf9b15fd81f65b8b0ba9659f744e3e",
         "rdod": 0.9777,
         "routing_state": "REST",
         "source": "QLatticeV2",
@@ -442,8 +442,8 @@
         "tool": "noderegister"
       },
       {
-        "created_utc": "2026-12-26T17:08:35.952229+00:00",
-        "packet_hash": "15744cc8175a8cebf9b437552b35f6ff06712fda1cb47f7077bda846a75e94a0",
+        "created_utc": "2026-12-26T23:14:14.499135+00:00",
+        "packet_hash": "10eaae6f8855008c036611ac40b4cf3db4b835bb7365f7bc0bae6f2d1659387b",
         "rdod": 0.999902112,
         "routing_state": "CONVERGE",
         "source": "QLatticeV2",
@@ -456,7 +456,7 @@
     "consensus": {
       "gate": 0.9777,
       "ok": true,
-      "packet": "96754eaeafb09ed13b75dd08179160cace8009d0858c6f3f0136473af6a1dae3",
+      "packet": "ae3e544133ed43fdb8d118450552191f60dafe1472557f0b86259d92400e75b2",
       "passed": true,
       "rdod": 0.9999524,
       "tosp": {
@@ -468,7 +468,7 @@
         "rdod_ops": 0.9777,
         "routing_state": "CONVERGE",
         "sigma": 1.0,
-        "timestamp_utc": "2026-12-26T17:08:38.112443+00:00"
+        "timestamp_utc": "2026-12-26T23:14:16.948319+00:00"
       },
       "votes": {
         "Andromedan": {
